@@ -23,3 +23,14 @@ This project demonstrates the transition from manual server configuration to **I
    ```bash
    git clone git@github.com:muhammeteminkoc5561-code/cloud-lab-autodeploy.git
    cd cloud-lab-autodeploy
+Run the deployment script:
+
+Bash
+chmod +x deploy.sh
+./deploy.sh
+⚙️ Infrastructure Details
+Persistence: Configured with --restart always for self-healing.
+
+Networking: Port 80 ingress rules configured via OCI Security Lists and iptables.
+
+Encoding: Full UTF-8 support for localized content.
